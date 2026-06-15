@@ -1,0 +1,8 @@
+We are hiring a Data Scientist.
+
+Required Skills:
+- Python
+- Machine Learning
+- Deep Learning
+- NLP
+- SQL

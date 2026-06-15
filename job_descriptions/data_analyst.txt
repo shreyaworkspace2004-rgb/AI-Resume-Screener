@@ -1,0 +1,8 @@
+We are looking for a Data Analyst.
+
+Required Skills:
+- Python
+- SQL
+- Power BI
+- Excel
+- Data Visualization
